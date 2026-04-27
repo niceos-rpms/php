@@ -1,0 +1,258 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.php.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "PHP-3.01"
+          }
+        }
+      ],
+      "name": "php",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "php"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "8.4.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "caa953cf858d4fd02de60aa7ee1d72c2e142158db6651ce0739755727ca4b5e9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f09cd7f243c2c8dd72ebbbf51f0f3c5d7cf274b185e2e983d9003e5380a80aa9"
+        }
+      ],
+      "purl": "pkg:rpm/php@8.4.11-1",
+      "type": "library",
+      "version": "8.4.11-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "04cd331380a8683a5c2503938eb51764d48d507c53ad4208d2c82e0eed779a00"
+        }
+      ],
+      "name": "php-8.4.11.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.php.net/distributions/php-8.4.11.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "php-8.4.11.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9fd94756ab0dc0c8b0a6d73207bb67041f7c0f694ecb970ed81411326b51b4dd"
+        }
+      ],
+      "name": "php-fpm.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/php-fpm.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "php-fpm.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "83930c6a6e30c67bc719b5776bc461a63daf0f08433a38c7e213f4607cb9b222"
+        }
+      ],
+      "name": "httpd.sysusers",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/httpd/raw/rawhide/f/httpd.sysusers"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "httpd.sysusers"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7d8279bebb9ffabc596a2699150e93d4ce4513245890b9b786d337288b19fa79"
+        }
+      ],
+      "name": "php-fpm.logrotate",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "7"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/php-fpm.logrotate"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "php-fpm.logrotate"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5a222ab2c3fc0145cb67a1c5125471bbf097de304e77c9858e7077a3b4fcad59"
+        }
+      ],
+      "name": "nginx-fpm.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "13"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/nginx-fpm.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "nginx-fpm.conf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b3b3f744c4c122302fcb11f39cac78d01cef15ee6f8bd67e98b3438efcf8dc95"
+        }
+      ],
+      "name": "nginx-php.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "14"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/nginx-php.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "nginx-php.conf"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.php.net/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "PHP-3.01"
+          }
+        }
+      ],
+      "name": "php",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "php"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "8.4.11-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "caa953cf858d4fd02de60aa7ee1d72c2e142158db6651ce0739755727ca4b5e9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f09cd7f243c2c8dd72ebbbf51f0f3c5d7cf274b185e2e983d9003e5380a80aa9"
+        }
+      ],
+      "purl": "pkg:rpm/php@8.4.11-1",
+      "type": "library",
+      "version": "8.4.11-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
