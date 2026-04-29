@@ -1,5 +1,5 @@
 Name:           php
-Version:        8.4.11
+Version:        8.4.20
 Release:        1%{?dist}
 Summary:        General-purpose scripting language especially suited to web development
 Summary(ru):    Язык программирования общего назначения, широко используемый для веб-разработки
@@ -227,5 +227,10 @@ install -Dp -m 0644 %{SOURCE14} %{buildroot}%{_sysconfdir}/nginx/default.d/php.c
 %{_mandir}/man8/*
 
 %changelog
+* Thu Apr 30 2026 NiceOS Team <support@niceos.ru> - 8.4.20-1
+- EN: Update PHP to version 8.4.20
+- RU: Обновление PHP до версии 8.4.20
+
+
 * Mon Jan 12 2026 NiceOS Team <niceos@ncsgp.ru> - 8.4.11-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
