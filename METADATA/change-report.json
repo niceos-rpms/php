@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:php-8.4.20.tar.xz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "php",
     "package_fields": {
@@ -9,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "8.4.11-1",
+        "changed": true,
+        "new": "8.4.20-1",
         "old": "8.4.11-1"
       },
       "name": {
@@ -24,33 +30,36 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "8.4.11",
+        "changed": true,
+        "new": "8.4.20",
         "old": "8.4.11"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "php-8.4.20.tar.xz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 6,
       "old_total": 6,
-      "removed": [],
+      "removed": [
+        "php-8.4.11.tar.xz"
+      ],
       "unchanged": [
         "httpd.sysusers",
         "nginx-fpm.conf",
         "nginx-php.conf",
-        "php-8.4.11.tar.xz",
         "php-fpm.logrotate",
         "php-fpm.service"
       ]
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "caa953cf858d4fd02de60aa7ee1d72c2e142158db6651ce0739755727ca4b5e9",
+      "changed_vs_lock": true,
+      "dst_sha256": "c7ab62aa4759f88a3035c3a80d8b8e27924e8d0245c608dcbbdd2161dbfe651e",
       "exists_in_core": true,
-      "new_sha256": "caa953cf858d4fd02de60aa7ee1d72c2e142158db6651ce0739755727ca4b5e9",
+      "new_sha256": "c7ab62aa4759f88a3035c3a80d8b8e27924e8d0245c608dcbbdd2161dbfe651e",
       "old_lock_sha256": "caa953cf858d4fd02de60aa7ee1d72c2e142158db6651ce0739755727ca4b5e9"
     },
     "spec_file": "php.spec",
@@ -64,5 +73,5 @@
   },
   "mode": "update",
   "package": "php",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260429T225411Z"
 }

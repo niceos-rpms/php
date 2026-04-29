@@ -1,6 +1,11 @@
 {
   "cpe_candidates": [
     {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:php:php-src:*:*:*:*:*:*:*:*",
+      "reason": "github php/php-src"
+    },
+    {
       "confidence": 0.15,
       "cpe": "cpe:2.3:a:php:php:*:*:*:*:*:*:*:*",
       "reason": "fallback package name"
@@ -28,10 +33,10 @@
       "zlib-devel >= 1.2.0"
     ],
     "Provides": [
-      "php-fpm(8.4.11)"
+      "php-fpm(8.4.20)"
     ],
     "Requires": [
-      "php = 8.4.11-1",
+      "php = 8.4.20-1",
       "systemd"
     ]
   },
@@ -41,7 +46,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/php@8.4.11-1"
+    "purl_rpm": "pkg:rpm/php@8.4.20-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -51,13 +56,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "f09cd7f243c2c8dd72ebbbf51f0f3c5d7cf274b185e2e983d9003e5380a80aa9",
+  "lock_sha256": "f1dd06e7c8a3d4ff74e70b29ad5d4ec2be3bd13805901cf99b260f2483a5cf16",
   "metadata_format": 2,
   "package_dir": "php",
   "package_dir_policy": "spec-basename",
@@ -79,16 +84,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "php-8.4.11.tar.xz",
-        "gost12": "253a6e5ee72ddbd707cfaa224c1e796c4044d070a56a94ce17ffadf64f007410",
+        "dst_name": "php-8.4.20.tar.xz",
+        "gost12": "e54c96507f7f3747607064a632e79d0484182dce933c0fbac2ef6090265ce19e",
         "index": 0,
         "kind": "Source",
-        "pool_path": "php-8.4.11.tar.xz",
-        "remote_url": "https://www.php.net/distributions/php-8.4.11.tar.xz",
-        "sha256": "04cd331380a8683a5c2503938eb51764d48d507c53ad4208d2c82e0eed779a00",
-        "size": 13632328,
-        "token": "https://www.php.net/distributions/php-8.4.11.tar.xz",
-        "wanted": "php-8.4.11.tar.xz"
+        "pool_path": "php-8.4.20.tar.xz",
+        "remote_url": "https://www.php.net/distributions/php-8.4.20.tar.xz",
+        "sha256": "e454c6f7c89a42f41ebb06dc5c3578e8c8b5f1a3f0da6675665affab04e221f7",
+        "size": 13685708,
+        "token": "https://www.php.net/distributions/php-8.4.20.tar.xz",
+        "wanted": "php-8.4.20.tar.xz"
       },
       {
         "dst_name": "php-fpm.service",
@@ -96,10 +101,10 @@
         "index": 1,
         "kind": "Source",
         "pool_path": "php-fpm.service",
-        "remote_url": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/php-fpm.service",
+        "remote_url": null,
         "sha256": "9fd94756ab0dc0c8b0a6d73207bb67041f7c0f694ecb970ed81411326b51b4dd",
         "size": 465,
-        "token": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/php-fpm.service",
+        "token": "php-fpm.service",
         "wanted": "php-fpm.service"
       },
       {
@@ -108,10 +113,10 @@
         "index": 2,
         "kind": "Source",
         "pool_path": "httpd.sysusers",
-        "remote_url": "https://src.fedoraproject.org/rpms/httpd/raw/rawhide/f/httpd.sysusers",
+        "remote_url": null,
         "sha256": "83930c6a6e30c67bc719b5776bc461a63daf0f08433a38c7e213f4607cb9b222",
         "size": 64,
-        "token": "https://src.fedoraproject.org/rpms/httpd/raw/rawhide/f/httpd.sysusers",
+        "token": "httpd.sysusers",
         "wanted": "httpd.sysusers"
       },
       {
@@ -120,10 +125,10 @@
         "index": 7,
         "kind": "Source",
         "pool_path": "php-fpm.logrotate",
-        "remote_url": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/php-fpm.logrotate",
+        "remote_url": null,
         "sha256": "7d8279bebb9ffabc596a2699150e93d4ce4513245890b9b786d337288b19fa79",
         "size": 203,
-        "token": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/php-fpm.logrotate",
+        "token": "php-fpm.logrotate",
         "wanted": "php-fpm.logrotate"
       },
       {
@@ -132,10 +137,10 @@
         "index": 13,
         "kind": "Source",
         "pool_path": "nginx-fpm.conf",
-        "remote_url": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/nginx-fpm.conf",
+        "remote_url": null,
         "sha256": "5a222ab2c3fc0145cb67a1c5125471bbf097de304e77c9858e7077a3b4fcad59",
         "size": 136,
-        "token": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/nginx-fpm.conf",
+        "token": "nginx-fpm.conf",
         "wanted": "nginx-fpm.conf"
       },
       {
@@ -144,10 +149,10 @@
         "index": 14,
         "kind": "Source",
         "pool_path": "nginx-php.conf",
-        "remote_url": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/nginx-php.conf",
+        "remote_url": null,
         "sha256": "b3b3f744c4c122302fcb11f39cac78d01cef15ee6f8bd67e98b3438efcf8dc95",
         "size": 473,
-        "token": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/nginx-php.conf",
+        "token": "nginx-php.conf",
         "wanted": "nginx-php.conf"
       }
     ],
@@ -157,22 +162,24 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "8.4.11-1",
-    "gost12": "dc422d83602c24b005b5b1962ce5d1a36a70c97adeb1ae8bb45262ac7707d316",
+    "evr": "8.4.20-1",
+    "gost12": "a9bbeb8af030c642edc9cac1f6985e63818dce7dcb203c11a2da31f360c7b9c9",
     "license": "PHP-3.01",
     "name_tag": "php",
-    "preprocessed_sha256": "eef5ef294d76be8f98eb7c68eab836d021f095d910167da7e2673c58566d6625",
+    "preprocessed_sha256": "b2ce3816d1c37f33bad0e5e320769b127e5e4af671905a97f2170b60ae448385",
     "release": "1",
-    "sha256": "caa953cf858d4fd02de60aa7ee1d72c2e142158db6651ce0739755727ca4b5e9",
+    "sha256": "c7ab62aa4759f88a3035c3a80d8b8e27924e8d0245c608dcbbdd2161dbfe651e",
     "summary": "General-purpose scripting language especially suited to web development",
-    "url": "https://www.php.net/",
-    "version": "8.4.11"
+    "url": "https://github.com/php/php-src",
+    "version": "8.4.20"
   },
   "upstream_hints": {
-    "github": [],
+    "github": [
+      "php/php-src"
+    ],
     "gitlab": [],
     "hosts": [
-      "src.fedoraproject.org",
+      "github.com",
       "www.php.net"
     ]
   }

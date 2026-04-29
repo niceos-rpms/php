@@ -5,7 +5,7 @@
       "externalReferences": [
         {
           "type": "website",
-          "url": "https://www.php.net/"
+          "url": "https://github.com/php/php-src"
         }
       ],
       "licenses": [
@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "8.4.11-1"
+          "value": "8.4.20-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "caa953cf858d4fd02de60aa7ee1d72c2e142158db6651ce0739755727ca4b5e9"
+          "value": "c7ab62aa4759f88a3035c3a80d8b8e27924e8d0245c608dcbbdd2161dbfe651e"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "f09cd7f243c2c8dd72ebbbf51f0f3c5d7cf274b185e2e983d9003e5380a80aa9"
+          "value": "f1dd06e7c8a3d4ff74e70b29ad5d4ec2be3bd13805901cf99b260f2483a5cf16"
         }
       ],
-      "purl": "pkg:rpm/php@8.4.11-1",
+      "purl": "pkg:rpm/php@8.4.20-1",
       "type": "library",
-      "version": "8.4.11-1"
+      "version": "8.4.20-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "04cd331380a8683a5c2503938eb51764d48d507c53ad4208d2c82e0eed779a00"
+          "content": "e454c6f7c89a42f41ebb06dc5c3578e8c8b5f1a3f0da6675665affab04e221f7"
         }
       ],
-      "name": "php-8.4.11.tar.xz",
+      "name": "php-8.4.20.tar.xz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://www.php.net/distributions/php-8.4.11.tar.xz"
+          "value": "https://www.php.net/distributions/php-8.4.20.tar.xz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "php-8.4.11.tar.xz"
+          "value": "php-8.4.20.tar.xz"
         }
       ],
       "type": "file"
@@ -85,7 +85,7 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/php-fpm.service"
+          "value": "php-fpm.service"
         },
         {
           "name": "niceos:pool_path",
@@ -113,7 +113,7 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/httpd/raw/rawhide/f/httpd.sysusers"
+          "value": "httpd.sysusers"
         },
         {
           "name": "niceos:pool_path",
@@ -141,7 +141,7 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/php-fpm.logrotate"
+          "value": "php-fpm.logrotate"
         },
         {
           "name": "niceos:pool_path",
@@ -169,7 +169,7 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/nginx-fpm.conf"
+          "value": "nginx-fpm.conf"
         },
         {
           "name": "niceos:pool_path",
@@ -197,7 +197,7 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/php/raw/rawhide/f/nginx-php.conf"
+          "value": "nginx-php.conf"
         },
         {
           "name": "niceos:pool_path",
@@ -212,7 +212,7 @@
       "externalReferences": [
         {
           "type": "website",
-          "url": "https://www.php.net/"
+          "url": "https://github.com/php/php-src"
         }
       ],
       "licenses": [
@@ -230,20 +230,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "8.4.11-1"
+          "value": "8.4.20-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "caa953cf858d4fd02de60aa7ee1d72c2e142158db6651ce0739755727ca4b5e9"
+          "value": "c7ab62aa4759f88a3035c3a80d8b8e27924e8d0245c608dcbbdd2161dbfe651e"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "f09cd7f243c2c8dd72ebbbf51f0f3c5d7cf274b185e2e983d9003e5380a80aa9"
+          "value": "f1dd06e7c8a3d4ff74e70b29ad5d4ec2be3bd13805901cf99b260f2483a5cf16"
         }
       ],
-      "purl": "pkg:rpm/php@8.4.11-1",
+      "purl": "pkg:rpm/php@8.4.20-1",
       "type": "library",
-      "version": "8.4.11-1"
+      "version": "8.4.20-1"
     },
     "tools": [
       {
