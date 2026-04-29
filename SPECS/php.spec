@@ -4,7 +4,7 @@ Release:        1%{?dist}
 Summary:        General-purpose scripting language especially suited to web development
 Summary(ru):    Язык программирования общего назначения, широко используемый для веб-разработки
 License:        PHP-3.01
-URL:            https://www.php.net/
+URL:            https://github.com/php/php-src
 Source0:        https://www.php.net/distributions/php-%{version}.tar.xz
 Source1:        php-fpm.service
 Source2:        httpd.sysusers
